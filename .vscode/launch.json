@@ -1,0 +1,47 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "deck_builder (module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "game_engine.deck_builder",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "rules_engine (module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "game_engine.rules_engine",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "cards (module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "game_engine.rules_engine",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "effects (module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "game_engine.rules_engine",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "game_state (module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "game_engine.rules_engine",
+      "cwd": "${workspaceFolder}"
+    },
+    {
+      "name": "train_dqn (module)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "game_engine.rules_engine",
+      "cwd": "${workspaceFolder}"
+    }
+  ]
+}
